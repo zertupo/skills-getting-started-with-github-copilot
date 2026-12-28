@@ -74,6 +74,82 @@ section h3 {
   margin-bottom: 8px;
 }
 
+.activity-card .participants {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #e1e7ef;
+}
+
+.activity-card .participants h5 {
+  margin-bottom: 6px;
+  color: #1a237e;
+  font-size: 0.9rem;
+}
+
+.activity-card .participant-list {
+  padding: 0;
+  color: #4b5563;
+  list-style: none;
+}
+
+.activity-card .participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 4px;
+  padding: 5px 0;
+  border-bottom: 1px solid #e8ebf0;
+}
+
+.activity-card .participant-item:last-child {
+  border-bottom: none;
+}
+
+.activity-card .participant-name {
+  overflow-wrap: anywhere;
+}
+
+.activity-card .participant-list .empty {
+  padding: 5px 0;
+  color: #777;
+  font-style: italic;
+}
+
+.activity-card .participant-delete {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  background-color: transparent;
+  color: #c62828;
+}
+
+.activity-card .participant-delete:hover {
+  background-color: #ffebee;
+}
+
+.activity-card .participant-delete:focus-visible {
+  outline: 2px solid #c62828;
+  outline-offset: 2px;
+}
+
+.activity-card .participant-delete:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.activity-card .participant-delete svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
 .form-group {
   margin-bottom: 15px;
 }
